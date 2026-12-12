@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13131a"/><stop offset="1" stop-color="#2b1d4a"/></linearGradient></defs>
+  <rect width="1200" height="400" fill="url(#g)"/>
+  <g transform="translate(110,110)">
+    <circle cx="90" cy="90" r="90" fill="#fa2921" opacity=".9"/>
+    <circle cx="150" cy="90" r="90" fill="#ed79b5" opacity=".8"/>
+    <circle cx="120" cy="140" r="90" fill="#ffb400" opacity=".75"/>
+    <circle cx="120" cy="60" r="90" fill="#1e83f7" opacity=".7"/>
+    <circle cx="120" cy="100" r="40" fill="#18c249" opacity=".9"/>
+  </g>
+  <text x="420" y="185" font-family="Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff">Immich</text>
+  <text x="420" y="250" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#c9c3e6">with Machine Learning on Railway</text>
+  <text x="420" y="300" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#8f88b3">Smart search · Faces · Postgres + VectorChord · Valkey</text>
+</svg>

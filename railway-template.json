@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/vergissberlin/railway/main/docs/railway-template.schema.json",
+  "schemaVersion": 1,
+  "project": "railwayapp-immich",
+  "repo": "vergissberlin/railwayapp-immich",
+  "displayName": "Immich (with Machine Learning)",
+  "publishedCode": "immich-ml",
+  "image": "https://raw.githubusercontent.com/vergissberlin/railwayapp-immich/main/template-header.svg",
+  "description": "Self-hosted Google Photos alternative: Immich with smart search, face recognition, Postgres (VectorChord) and Valkey.",
+  "workspaceAutomation": false
+}

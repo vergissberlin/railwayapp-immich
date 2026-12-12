@@ -1,0 +1,38 @@
+# Local smoke test of the same images the Railway template uses.
+# Usage: DB_PASSWORD=change-me docker compose up --build
+name: immich-railway
+
+services:
+  immich-server:
+    build: ./server
+    environment:
+      DB_HOSTNAME: postgres
+      DB_PASSWORD: ${DB_PASSWORD:-postgres}
+      REDIS_HOSTNAME: valkey
+      IMMICH_MACHINE_LEARNING_URL: http://immich-machine-learning:3003
+    volumes:
+      - library:/data
+    ports:
+      - "2283:2283"
+    depends_on: [postgres, valkey]
+
+  immich-machine-learning:
+    build: ./machine-learning
+    volumes:
+      - model-cache:/cache
+
+  valkey:
+    build: ./valkey
+
+  postgres:
+    build: ./postgres
+    shm_size: 128mb
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  library:
+  model-cache:
+  pgdata:
