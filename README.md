@@ -4,7 +4,7 @@
 
 Deploy [Immich](https://immich.app) – the self-hosted Google Photos alternative – on Railway, **including the machine learning service** for smart search (CLIP), face detection and recognition.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/TEMPLATE_CODE?referralCode=2_sIT9&utm_medium=integration&utm_source=template&utm_campaign=generic)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/S4lBnL?referralCode=2_sIT9&utm_medium=integration&utm_source=template&utm_campaign=generic)
 
 ## ✨ Features
 
@@ -50,14 +50,16 @@ The first time a photo is processed, the machine learning service downloads its 
 
 Immich keeps **all original photos and videos plus generated thumbnails and transcoded videos** on the `/data` volume. Railway bills volumes by size used (currently **$0.15 per GB and month**), so a 100 GB library costs about $15/month for storage alone – on top of RAM and CPU.
 
-Typical usage measured on Railway (small library, idle):
+Measured on Railway (test deploy of v3.4.2, 12 Dec 2026, two test photos):
 
-| Service | RAM idle | RAM while processing |
+| Service | RAM after start | RAM peak (first ML run) |
 |---|---|---|
-| immich-server | ~ 300–450 MB | up to 1 GB (thumbnail generation, video transcoding) |
-| immich-machine-learning | ~ 150 MB (models unloaded) | 1–1.5 GB (CLIP + faces loaded) |
-| Postgres | ~ 50–100 MB | ~ 200 MB |
-| Valkey | ~ 10 MB | ~ 20 MB |
+| immich-server | ~ 0.85–0.95 GB | ~ 1.7 GB |
+| immich-machine-learning | ~ 0.2 GB before first job | ~ 2–2.8 GB (CLIP, face and OCR models loaded) |
+| Postgres (VectorChord) | ~ 0.9–1.0 GB | ~ 1.0 GB |
+| Valkey | ~ 10 MB | ~ 25 MB |
+
+Plan with **about 4 GB RAM in total (≈ $40/month at $10 per GB-month) plus storage**. The ML model cache needs ~ 2.2 GB on its volume, Postgres starts at ~ 0.5 GB.
 
 Tips to keep the bill low:
 
