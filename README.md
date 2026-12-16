@@ -4,7 +4,7 @@
 
 Deploy [Immich](https://immich.app) – the self-hosted Google Photos alternative – on Railway, **including the machine learning service** for smart search (CLIP), face detection and recognition.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/S4lBnL?referralCode=2_sIT9&utm_medium=integration&utm_source=template&utm_campaign=generic)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/nEwkP4?referralCode=2_sIT9&utm_medium=integration&utm_source=template&utm_campaign=generic)
 
 ## ✨ Features
 
