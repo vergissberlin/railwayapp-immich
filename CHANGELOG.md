@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.0.0 (2026-12-16)
+
+
+### Features
+
+* Immich v3.4.2 with machine learning template for Railway ([9fff94b](https://github.com/vergissberlin/railwayapp-immich/commit/9fff94b7333104dad676488a664096414f2bcc92))
+
+
+### Documentation
+
+* add marketplace readme sections ([c832036](https://github.com/vergissberlin/railwayapp-immich/commit/c832036f8dbf1a932ad48a8390395486005c141b))
+* add measured resource usage and template code ([9834f22](https://github.com/vergissberlin/railwayapp-immich/commit/9834f2224d3ca3caf03592dc5fc66759adbebe65))
+* point deploy button to template nEwkP4 ([bed4783](https://github.com/vergissberlin/railwayapp-immich/commit/bed478316efa54ea264ca23069466cc08bf2f9f6))
