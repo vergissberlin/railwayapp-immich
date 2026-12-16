@@ -6,6 +6,50 @@ Deploy [Immich](https://immich.app) – the self-hosted Google Photos alternativ
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/nEwkP4?referralCode=2_sIT9&utm_medium=integration&utm_source=template&utm_campaign=generic)
 
+# Deploy and Host Immich with Machine Learning
+
+This template deploys four services that are already connected over Railway's private network:
+**immich-server** (API, web UI and background jobs, public HTTPS domain), **immich-machine-learning**
+(CPU inference for smart search, faces and OCR), **Postgres 14 with VectorChord** and **Valkey** as job queue.
+
+## About Hosting Immich with Machine Learning
+
+Each component runs as its own service. The photo library (`/data`), the ML model cache (`/cache`) and the
+database live on persistent volumes, image versions are pinned to the official Immich release, and the database
+password is generated for you. Only immich-server is public; Postgres, Valkey and the ML service stay private.
+
+**Resource need:** plan with **about 4 GB RAM in total (roughly 40 USD/month at 10 USD per GB-month)** plus
+storage for your photo library. Volumes are billed by used size.
+
+## Why Deploy Immich with Machine Learning on Railway
+
+* Machine learning included: CLIP smart search, face detection/recognition and OCR – unlike existing Immich templates without ML or stuck on 1.106.x
+* The database image Immich officially requires (VectorChord), pinned to the release's docker-compose
+* No inputs needed: generated database password, private networking, public domain
+* Server and ML always run the same release, kept up to date by Renovate as one grouped pull request
+
+## Common Use Cases
+
+* A private Google Photos replacement for family photos and videos, with the Immich mobile apps
+* Search your library by description ("dog on the beach") instead of file names
+* Automatic grouping of people by face
+* Self-hosted photo backup with full control over your data
+
+## Dependencies for Immich with Machine Learning
+
+| Service | Source | Volume |
+| --- | --- | --- |
+| immich-server | `server/` → `ghcr.io/immich-app/immich-server:v3.4.2` | `/data` |
+| immich-machine-learning | `machine-learning/` → `ghcr.io/immich-app/immich-machine-learning:v3.4.2` | `/cache` |
+| Postgres | `postgres/` → `ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0` | `/var/lib/postgresql/data` |
+| Valkey | `valkey/` → `valkey/valkey:9` | – |
+
+### Deployment Dependencies
+
+* [Immich](https://immich.app) and the [Immich documentation](https://docs.immich.app)
+* [VectorChord](https://github.com/tensorchord/VectorChord)
+* [Valkey](https://valkey.io)
+
 ## ✨ Features
 
 * Immich **v3.4.2** (server + web UI) and **immich-machine-learning** (CPU) on the same pinned release
