@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/vergissberlin/railwayapp-immich/compare/v1.0.0...v1.0.1) (2026-12-17)
+
+
+### Documentation
+
+* point deploy button to published template immich-with-ml ([7f15c92](https://github.com/vergissberlin/railwayapp-immich/commit/7f15c92a06a91d7d439a89e5c4105a95f0d3a0cf))
+* point deploy button to published template immich-with-ml ([99c657a](https://github.com/vergissberlin/railwayapp-immich/commit/99c657ac1b2e0e6207876ea189df542782c3e9fd))
+
 ## 1.0.0 (2026-12-16)
 
 
