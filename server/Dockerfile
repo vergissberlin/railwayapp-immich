@@ -1,6 +1,6 @@
 # Immich server (API + web UI + background jobs)
 # Keep this tag in sync with machine-learning/Dockerfile (Renovate groups both).
-FROM ghcr.io/immich-app/immich-server:v3.4.2
+FROM ghcr.io/immich-app/immich-server:v3.4.3
 
 # Defaults matching the official docker-compose.yml / example.env of the release.
 ENV DB_USERNAME=postgres \
