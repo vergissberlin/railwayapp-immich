@@ -4,8 +4,9 @@
   "project": "railwayapp-immich",
   "repo": "vergissberlin/railwayapp-immich",
   "displayName": "Immich (with Machine Learning)",
-  "publishedCode": "immich-ml",
-  "image": "https://raw.githubusercontent.com/vergissberlin/railwayapp-immich/main/template-header.svg",
+  "publishedCode": "immich-with-ml",
+  "image": "https://raw.githubusercontent.com/vergissberlin/railwayapp-immich/main/logo-immich.svg",
   "description": "Self-hosted Google Photos alternative: Immich with smart search, face recognition, Postgres (VectorChord) and Valkey.",
-  "workspaceAutomation": false
+  "workspaceAutomation": false,
+  "logoFile": "logo-immich.svg"
 }
