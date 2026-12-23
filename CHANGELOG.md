@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.1](https://github.com/vergissberlin/railwayapp-immich/compare/v1.0.0...v1.0.1) (2026-12-23)
+
+
+### Documentation
+
+* absolute template header URL, square logo and clean deploy button ([e4c23de](https://github.com/vergissberlin/railwayapp-immich/commit/e4c23de9d7f4f0ebf0b12b205b7c33ff15181398))
+* fix template header (absolute banner URL, logo, deploy button) ([bff0c4f](https://github.com/vergissberlin/railwayapp-immich/commit/bff0c4f8d11825315a2baeeec77c922e25480225))
+* point deploy button to published template immich-with-ml ([7f15c92](https://github.com/vergissberlin/railwayapp-immich/commit/7f15c92a06a91d7d439a89e5c4105a95f0d3a0cf))
+* point deploy button to published template immich-with-ml ([99c657a](https://github.com/vergissberlin/railwayapp-immich/commit/99c657ac1b2e0e6207876ea189df542782c3e9fd))
+
 ## 1.0.0 (2026-12-16)
 
 
